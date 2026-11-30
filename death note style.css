@@ -91,31 +91,46 @@ section {
     border-radius: 5px;
 }
 
-/* TÍTULOS */
 
-h2 {
-    color: #c90000;
-    font-family: 'Creepster', cursive;
-    font-size: 35px;
-    margin-bottom: 20px;
-    text-shadow: 0 0 10px #700000;
+/* TIPOGRAFÍA DEATH NOTE */
+
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Special+Elite&family=Cinzel+Decorative:wght@700&display=swap');
+
+/* TEXTO GENERAL */
+body {
+    font-family: 'Special Elite', serif;
+    color: #e5e5e5;
 }
 
-h3 {
-    color: #eee;
-    margin-bottom: 15px;
-    border-bottom: 1px solid #700000;
-    padding-bottom: 10px;
+/* TÍTULOS PRINCIPALES */
+h1 {
+    font-family: 'UnifrakturCook', cursive;
+    color: #b00000;
+    font-size: 55px;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 5px black,
+                 0 0 12px #a00000;
 }
 
-/* TEXTOS */
-
-p {
-    color: #bbb;
-    line-height: 1.9;
-    font-size: 16px;
+/* SUBTÍTULOS */
+h2, h3 {
+    font-family: 'Cinzel Decorative', serif;
+    color: #b00000;
+    text-shadow: 0 0 8px #650000;
 }
 
+/* PÁRRAFOS */
+p, li, a, button {
+    font-family: 'Special Elite', serif;
+}
+
+/* EFECTO PARA EL LOGO */
+.logo {
+    font-family: 'UnifrakturCook', cursive;
+    font-size: 65px;
+    color: #c00000;
+    text-shadow: 0 0 15px #900000;
+}
 /* TARJETAS */
 
 .card {
