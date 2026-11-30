@@ -1,0 +1,40 @@
+/* Estilos generales y tipografía */
+body {
+    background-color: #000000;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Uniformidad y diseño de las imágenes del carrusel */
+.carousel-item img {
+    height: 300px;
+    object-fit: cover;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Botones de navegación personalizados y estéticos */
+.custom-carousel-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgb(113, 196, 128);
+    border: 1px solid #2b422e;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s ease;
+}
+
+.custom-carousel-btn:hover {
+    background-color: #0d6efd;
+    border-color: #020203;
+    color: rgb(116, 183, 130);
+}
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("image copy 6.png");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.22;
+    z-index: -1;
+    pointer-events: none;
+}

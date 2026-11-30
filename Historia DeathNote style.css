@@ -1,0 +1,390 @@
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: #e5e5e5;
+    font-family: 'Special Elite', cursive;
+    overflow-x: hidden;
+}
+
+/* FONDO OSCURO */
+
+/* fondo */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("death\ note\ imagen\ gaga.jpg");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.22;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* ENCABEZADO */
+
+header {
+    background: linear-gradient(180deg, #000, #180000);
+    padding: 35px 20px;
+    text-align: center;
+    border-bottom: 2px solid #a00000;
+    box-shadow: 0 5px 25px #ff000033;
+}
+
+header h1 {
+    font-family: 'Creepster', cursive;
+    color: #c90000;
+    font-size: 55px;
+    letter-spacing: 5px;
+    text-shadow: 0 0 10px red, 0 0 25px #700000;
+}
+
+/* NAVEGACIÓN */
+
+nav {
+    background: #101010;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #550000;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 17px;
+    transition: 0.4s;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: red;
+    text-shadow: 0 0 12px red;
+}
+
+/* CONTENIDO */
+
+main {
+    width: 85%;
+    max-width: 1200px;
+    margin: 45px auto;
+}
+
+section {
+    margin-bottom: 40px;
+    padding: 30px;
+    background: #111;
+    border-left: 4px solid #990000;
+    box-shadow: 0 0 20px #000;
+    border-radius: 5px;
+}
+
+
+/* TIPOGRAFÍA DEATH NOTE */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap');
+
+/* TEXTO GENERAL */
+body {
+    font-family: 'Cinzel Decorative', serif;
+    color: #e5e5e5;
+}
+
+/* TÍTULOS PRINCIPALES */
+h1 {
+    font-family: 'Cinzel Decorative', serif;
+
+    color: hsl(0, 0%, 100%);
+    font-size: 55px;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 5px black,
+                 0 0 12px hsl(0, 0%, 100%);
+}
+
+/* SUBTÍTULOS */
+h2, h3 {
+    font-family: 'Cinzel Decorative', serif;
+    color: #b00000;
+    text-shadow: 0 0 8px #650000;
+}
+
+/* PÁRRAFOS */
+p, li, a, button {
+    font-family: 'Special Elite', serif;
+}
+
+/* EFECTO PARA EL LOGO */
+.logo {
+    font-family: 'UnifrakturCook', cursive;
+    font-size: 65px;
+    color: #c00000;
+    text-shadow: 0 0 15px #900000;
+}
+/* TARJETAS */
+.card-group {
+    max-width: 750px;
+    margin: 0 auto;
+}
+.card {
+    background: linear-gradient(145deg, #1b1b1b, #080808);
+    border: 1px solid #550000;
+    border-radius: 8px;
+    padding: 25px;
+    margin: 20px 0;
+    transition: 0.4s;
+}
+.card-group .card {
+    margin: 0 10px;
+    border-radius: 8px;
+    overflow: hidden; 
+}
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #ff0000;
+    box-shadow: 0 0 25px #a0000055;
+}
+.card-img-top {
+    height: 450px;
+    object-fit: cover;
+}
+
+/* BOTONES */
+
+button {
+    background: #850000;
+    color: white;
+    border: 1px solid #ff0000;
+    padding: 13px 25px;
+    font-family: 'Special Elite', cursive;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c00000;
+    box-shadow: 0 0 20px red;
+    transform: scale(1.05);
+}
+
+/* ENLACES */
+
+a {
+    color: #d00000;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: white;
+    text-shadow: 0 0 10px red;
+}
+
+/* LISTAS */
+
+ul, ol {
+    padding-left: 30px;
+    color: #ccc;
+}
+
+li {
+    padding: 8px;
+}
+
+/* TABLAS */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #111;
+}
+
+th {
+    background: #700000;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    border: 1px solid #440000;
+    padding: 12px;
+    color: #ccc;
+}
+
+tr:hover {
+    background: #270000;
+}
+
+/* FORMULARIOS */
+
+input, textarea, select {
+    background: #151515;
+    color: white;
+    border: 1px solid #770000;
+    padding: 12px;
+    border-radius: 4px;
+    width: 100%;
+    margin: 10px 0;
+    font-family: 'Special Elite', cursive;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: red;
+    box-shadow: 0 0 10px #900000;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background: #050505;
+    text-align: center;
+    padding: 30px;
+    border-top: 2px solid #990000;
+    color: #777;
+    box-shadow: 0 -5px 20px #55000033;
+}
+
+/* SELECCIÓN DE TEXTO */
+
+::selection {
+    background: #990000;
+    color: white;
+}
+
+/* BARRA DE DESPLAZAMIENTO */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #750000;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: red;
+}
+
+/* ANIMACIÓN DE APARICIÓN */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+section, .card {
+    animation: aparecer 1s ease;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 700px) {
+    header h1 {
+        font-size: 35px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    nav a {
+        display: block;
+        margin: 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
+
+/* =================================
+   BOTONES ESTILO DEATH NOTE
+================================= */
+
+button {
+    background: linear-gradient(145deg, #1a0000, #080808);
+    color: #d8d8d8;
+    border: 1px solid #850000;
+    padding: 12px 25px;
+    margin: 8px;
+    border-radius: 3px;
+    font-family: 'Special Elite', serif;
+    font-size: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 0 8px #50000055;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+
+button:hover {
+    background: #850000;
+    color: white;
+    border-color: #ff0000;
+    box-shadow: 0 0 10px red, 0 0 25px #700000;
+    transform: scale(1.07);
+}
+
+/* EFECTO AL PRESIONAR */
+
+button:active {
+    transform: scale(0.95);
+    background: #350000;
+}
+
+/* BOTONES CON CLASE PERSONALIZADA */
+
+.boton-deathnote {
+    background: #080808;
+    color: #c90000;
+    border: 2px solid #990000;
+    padding: 14px 30px;
+    font-family: 'Cinzel Decorative', serif;
+    font-weight: bold;
+    text-shadow: 0 0 5px #900000;
+    box-shadow: 0 0 10px #500000;
+}
+
+.boton-deathnote:hover {
+    background: #990000;
+    color: white;
+    box-shadow: 0 0 20px red;
+}
+
+/* BOTÓN OSCURO */
+
+.boton-oscuro {
+    background: #000;
+    color: white;
+    border: 1px solid #555;
+    padding: 12px 25px;
+}
+
+.boton-oscuro:hover {
+    background: #222;
+    border-color: red;
+    color: red;
+}
+
