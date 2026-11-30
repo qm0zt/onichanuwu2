@@ -1,25 +1,17 @@
 /* Estilos generales y tipografía */
 body {
-    background-color: #f8f9fa;
+    background-color: #000000;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* Marco elegante para las imágenes */
-.image-frame {
-    padding: 12px;
-    background: #ffffff;
-    border: 1px solid #dee2e6;
-    border-radius: 1rem;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-}
-
-/* Altura fija y ajuste uniforme de las imágenes */
+/* Uniformidad y diseño de las imágenes del carrusel */
 .carousel-item img {
-    height: 380px;
+    height: 300px;
     object-fit: cover;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
 }
 
-/* Botones de navegación circulares y personalizados */
+/* Botones de navegación personalizados y estéticos */
 .custom-carousel-btn {
     width: 40px;
     height: 40px;
@@ -33,4 +25,5 @@ body {
 .custom-carousel-btn:hover {
     background-color: #0d6efd;
     border-color: #0d6efd;
+    color: white;
 }
