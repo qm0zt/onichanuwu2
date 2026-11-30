@@ -1,40 +1,310 @@
-css
-/* Fondo negro y letras rojas */
+
+/* =====================================
+   DEATH NOTE - DISEÑO COMPLETO
+   ===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Creepster&family=Special+Elite&family=Roboto:wght@300;400;700&display=swap');
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
 body {
-    background-color: black;
-    color: red;
-    font-family: Arial, sans-serif;
+    background: #080808;
+    color: #e5e5e5;
+    font-family: 'Special Elite', cursive;
+    overflow-x: hidden;
 }
 
-/* Títulos */
-h1, h2, h3, h4, h5, h6 {
-    color: red;
+/* FONDO OSCURO */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(circle at 50% 20%, #35000055, transparent 60%),
+        linear-gradient(135deg, #050505, #151515, #080808);
+    z-index: -1;
 }
 
-/* Párrafos y textos */
-p, span, li, label {
-    color: red;
+/* ENCABEZADO */
+
+header {
+    background: linear-gradient(180deg, #000, #180000);
+    padding: 35px 20px;
+    text-align: center;
+    border-bottom: 2px solid #a00000;
+    box-shadow: 0 5px 25px #ff000033;
 }
 
-/* Enlaces */
+header h1 {
+    font-family: 'Creepster', cursive;
+    color: #c90000;
+    font-size: 55px;
+    letter-spacing: 5px;
+    text-shadow: 0 0 10px red, 0 0 25px #700000;
+}
+
+/* NAVEGACIÓN */
+
+nav {
+    background: #101010;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #550000;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 17px;
+    transition: 0.4s;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: red;
+    text-shadow: 0 0 12px red;
+}
+
+/* CONTENIDO */
+
+main {
+    width: 85%;
+    max-width: 1200px;
+    margin: 45px auto;
+}
+
+section {
+    margin-bottom: 40px;
+    padding: 30px;
+    background: #111;
+    border-left: 4px solid #990000;
+    box-shadow: 0 0 20px #000;
+    border-radius: 5px;
+}
+
+/* TÍTULOS */
+
+h2 {
+    color: #c90000;
+    font-family: 'Creepster', cursive;
+    font-size: 35px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #700000;
+}
+
+h3 {
+    color: #eee;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #700000;
+    padding-bottom: 10px;
+}
+
+/* TEXTOS */
+
+p {
+    color: #bbb;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+/* TARJETAS */
+
+.card {
+    background: linear-gradient(145deg, #1b1b1b, #080808);
+    border: 1px solid #550000;
+    border-radius: 8px;
+    padding: 25px;
+    margin: 20px 0;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #ff0000;
+    box-shadow: 0 0 25px #a0000055;
+}
+
+/* IMÁGENES */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #550000;
+    border-radius: 5px;
+    transition: 0.4s;
+}
+
+img:hover {
+    filter: brightness(1.15);
+    box-shadow: 0 0 20px #990000;
+}
+
+/* BOTONES */
+
+button {
+    background: #850000;
+    color: white;
+    border: 1px solid #ff0000;
+    padding: 13px 25px;
+    font-family: 'Special Elite', cursive;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c00000;
+    box-shadow: 0 0 20px red;
+    transform: scale(1.05);
+}
+
+/* ENLACES */
+
 a {
-    color: red;
+    color: #d00000;
+    transition: 0.3s;
 }
 
 a:hover {
     color: white;
+    text-shadow: 0 0 10px red;
 }
 
-/* Botones */
-button {
-    background-color: black;
-    color: red;
-    border: 1px solid red;
-    padding: 10px 20px;
-    cursor: pointer;
+/* LISTAS */
+
+ul, ol {
+    padding-left: 30px;
+    color: #ccc;
 }
 
-button:hover {
-    background-color: red;
-    color: black;
+li {
+    padding: 8px;
+}
+
+/* TABLAS */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #111;
+}
+
+th {
+    background: #700000;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    border: 1px solid #440000;
+    padding: 12px;
+    color: #ccc;
+}
+
+tr:hover {
+    background: #270000;
+}
+
+/* FORMULARIOS */
+
+input, textarea, select {
+    background: #151515;
+    color: white;
+    border: 1px solid #770000;
+    padding: 12px;
+    border-radius: 4px;
+    width: 100%;
+    margin: 10px 0;
+    font-family: 'Special Elite', cursive;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: red;
+    box-shadow: 0 0 10px #900000;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background: #050505;
+    text-align: center;
+    padding: 30px;
+    border-top: 2px solid #990000;
+    color: #777;
+    box-shadow: 0 -5px 20px #55000033;
+}
+
+/* SELECCIÓN DE TEXTO */
+
+::selection {
+    background: #990000;
+    color: white;
+}
+
+/* BARRA DE DESPLAZAMIENTO */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #750000;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: red;
+}
+
+/* ANIMACIÓN DE APARICIÓN */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+section, .card {
+    animation: aparecer 1s ease;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 700px) {
+    header h1 {
+        font-size: 35px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    nav a {
+        display: block;
+        margin: 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
 }
