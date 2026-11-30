@@ -129,7 +129,10 @@ p, li, a, button {
     text-shadow: 0 0 15px #900000;
 }
 /* TARJETAS */
-
+.card-group {
+    max-width: 750px;
+    margin: 0 auto;
+}
 .card {
     background: linear-gradient(145deg, #1b1b1b, #080808);
     border: 1px solid #550000;
@@ -137,8 +140,6 @@ p, li, a, button {
     padding: 25px;
     margin: 20px 0;
     transition: 0.4s;
-    max-width: 750px;
-    margin: 0 auto;
 }
 .card-group .card {
     margin: 0 10px;
