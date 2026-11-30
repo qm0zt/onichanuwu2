@@ -152,7 +152,7 @@ p, li, a, button {
     box-shadow: 0 0 25px #a0000055;
 }
 .card-img-top {
-    height: 400px;
+    height: 500px;
     object-fit: cover;
 }
 
