@@ -98,3 +98,22 @@ footer {
         margin: 8px;
     }
 }
+
+/* BOTON VOLVER */
+.volver {
+    display: inline-block;
+    background-color: transparent;
+    color: #ff2eaa;
+    border: 2px solid #ff2eaa;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.volver:hover {
+    background-color: #ff2eaa;
+    color: white;
+    box-shadow: 0 0 15px #ff2eaa;
+}
