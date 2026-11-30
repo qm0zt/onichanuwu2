@@ -1,0 +1,100 @@
+
+/* ESTILO GENERAL */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #100d20;
+    color: white;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: #19132b;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 2px solid #ff2eaa;
+}
+
+header h1 {
+    color: #ff2eaa;
+    font-size: 35px;
+    text-shadow: 0 0 10px #ff2eaa;
+}
+
+/* MENU */
+nav {
+    background-color: #241638;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #00eaff;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff2eaa;
+}
+
+/* CONTENIDO */
+main {
+    width: 80%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+/* TITULOS */
+h2 {
+    color: #00eaff;
+    text-shadow: 0 0 8px #00eaff;
+    border-bottom: 1px solid #ff2eaa;
+    padding-bottom: 10px;
+}
+
+/* PARRAFOS */
+p {
+    color: #e4dff0;
+    font-size: 17px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+/* IMAGENES */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 25px auto;
+    border: 2px solid #00eaff;
+    border-radius: 10px;
+}
+
+/* PIE DE PAGINA */
+footer {
+    background-color: #19132b;
+    color: #00eaff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 2px solid #ff2eaa;
+}
+
+/* ADAPTACION A CELULARES */
+@media (max-width: 600px) {
+    main {
+        width: 90%;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
