@@ -101,11 +101,11 @@ body {
 /* TÍTULOS PRINCIPALES */
 h1 {
     font-family: 'UnifrakturCook', cursive;
-    color: #b00000;
+    color: hsl(0, 0%, 100%);
     font-size: 55px;
     letter-spacing: 3px;
     text-shadow: 2px 2px 5px black,
-                 0 0 12px #a00000;
+                 0 0 12px hsl(0, 0%, 100%);
 }
 
 /* SUBTÍTULOS */
