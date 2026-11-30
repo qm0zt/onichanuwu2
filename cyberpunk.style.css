@@ -11,16 +11,16 @@ body {
 }
 
 .navbar-brand {
-    color: #fcee0a !important;
+    color: #fcee0a;
     font-weight: bold;
 }
 
 .nav-link {
-    color: white !important;
+    color: white;
 }
 
 .nav-link:hover {
-    color: #fcee0a !important;
+    color: #fcee0a;
 }
 
 
