@@ -7,11 +7,11 @@ body {
 
 .navbar {
     background-color: #111;
-    border-bottom: 2px solid #fcee0a;
+    border-bottom: 2px solid #6effe7;
 }
 
 .navbar-brand {
-    color: #fcee0a;
+    color: #ff2fd2;
     font-weight: bold;
 }
 
@@ -20,7 +20,7 @@ body {
 }
 
 .nav-link:hover {
-    color: #fcee0a;
+    color: #6cff58;
 }
 
 
@@ -32,10 +32,10 @@ body {
 }
 
 #inicio h1 {
-    color: #fcee0a;
+    color: #56fff7;
     font-size: 50px;
     font-weight: bold;
-    text-shadow: 0 0 15px #fcee0a;
+    text-shadow: 0 0 15px #ff4ac3;
 }
 
 #inicio p {
