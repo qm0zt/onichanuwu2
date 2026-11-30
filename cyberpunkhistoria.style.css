@@ -114,6 +114,6 @@ footer {
 
 .volver:hover {
     background-color: #ff2eaa;
-    color: white;
+    color: rgb(255, 0, 200);
     box-shadow: 0 0 15px #ff2eaa;
 }
